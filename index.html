@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>DressUp — Virtual Try-On Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#faf9f6",
+            "inverse-surface": "#2f312f",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#e3e2e0",
+            "on-background": "#1a1c1a",
+            "tertiary-fixed-dim": "#b8c4ff",
+            "tertiary-fixed": "#dde1ff",
+            "on-secondary-fixed": "#0f0069",
+            "on-error-container": "#93000a",
+            "primary": "#000000",
+            "background": "#faf9f6",
+            "on-surface": "#1a1c1a",
+            "on-secondary": "#ffffff",
+            "primary-container": "#1c1b1b",
+            "on-primary-fixed": "#1c1b1b",
+            "surface": "#faf9f6",
+            "secondary-fixed-dim": "#c3c0ff",
+            "on-tertiary-container": "#7180c4",
+            "on-secondary-fixed-variant": "#3323cc",
+            "on-tertiary-fixed": "#001354",
+            "primary-fixed-dim": "#c8c6c5",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f4f3f1",
+            "outline-variant": "#c4c7c7",
+            "on-secondary-container": "#fffbff",
+            "outline": "#747878",
+            "on-primary-container": "#858383",
+            "surface-container-high": "#e9e8e5",
+            "surface-container": "#efeeeb",
+            "on-surface-variant": "#444748",
+            "tertiary-container": "#001354",
+            "surface-dim": "#dbdad7",
+            "surface-container-highest": "#e3e2e0",
+            "secondary-fixed": "#e2dfff",
+            "surface-tint": "#5f5e5e",
+            "secondary": "#4b41e1",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#f2f1ee",
+            "inverse-primary": "#c8c6c5",
+            "primary-fixed": "#e5e2e1",
+            "on-tertiary-fixed-variant": "#334282",
+            "on-primary-fixed-variant": "#474646",
+            "secondary-container": "#645efb",
+            "tertiary": "#000000"
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-md": "1rem",
+            "margin-lg": "2rem",
+            "margin": "1.25rem",
+            "space-xl": "2.5rem",
+            "gutter": "1rem",
+            "gutter-sm": "0.75rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem"
+          },
+          fontFamily: {
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Bodoni Moda", "serif"],
+            "headline-lg-mobile": ["Bodoni Moda", "serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "display-hero": ["Bodoni Moda", "serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Bodoni Moda", "serif"]
+          },
+          fontSize: {
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.12em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-hero": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="bg-[#eeece7] font-body-md text-body-md text-on-surface antialiased min-h-screen flex justify-center">
+  <!-- Mobile-First Atelier App Shell -->
+  <div class="relative w-full max-w-[460px] min-h-screen bg-surface flex flex-col shadow-[0_0_60px_rgba(26,28,26,0.08)]">
+
+    <!-- Persistent Fixed Top App Bar -->
+    <header class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[460px] z-40 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+      <div class="h-16 px-margin flex items-center justify-between">
+        <a href="#camerino" class="flex items-center gap-space-sm group" aria-label="Vai al Camerino Virtuale">
+          <div class="w-8 h-8 rounded-lg bg-surface-container-lowest border border-on-surface/10 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+            <svg viewBox="0 0 24 24" class="w-5 h-5 text-on-surface" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 3l6.5 4.2v9.6L12 21l-6.5-4.2V7.2L12 3z" />
+              <circle cx="12" cy="11.5" r="2.2" />
+              <path d="M9.5 16.5c.7-1.4 1.6-2 2.5-2s1.8.6 2.5 2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-none">DressUp</span>
+            <span id="header-subtitle" class="font-label-sm text-label-sm uppercase text-on-surface-variant leading-none mt-0.5">Atelier</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-space-xs">
+          <button id="btn-atelier-status" type="button" aria-label="Notifiche e stato atelier" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors relative">
+            <span class="material-symbols-outlined text-[22px]">notifications</span>
+            <span id="notif-dot" class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span>
+          </button>
+          <a id="header-avatar-link" href="#profilo" aria-label="Profilo Personale" class="w-11 h-11 flex items-center justify-center">
+            <img id="header-avatar-img" src="assets/looks/base-studio.png" alt="Profilo attivo" class="w-8 h-8 rounded-full object-cover object-top ring-1 ring-surface-variant" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dynamic View Container -->
+    <main id="app-main" class="flex flex-col relative w-full pt-16 pb-28 bg-surface flex-grow"></main>
+
+    <!-- Persistent Floating Bottom Navigation Dock -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[460px] z-40 pb-safe pointer-events-none" aria-label="Navigazione principale">
+      <div class="px-margin pb-3 pt-1">
+        <div id="bottom-nav" class="pointer-events-auto h-16 w-full bg-surface rounded-full shadow-[0_12px_36px_rgba(26,28,26,0.10)] border border-on-surface/10 px-2 flex items-center justify-between">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mini Toast Notification -->
+    <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 max-w-[90vw] px-4 py-2.5 rounded-full bg-primary text-on-primary font-body-sm text-body-sm shadow-xl transition-all duration-300 opacity-0 pointer-events-none flex items-center gap-2 whitespace-nowrap">
+      <span class="material-symbols-outlined text-[16px] text-secondary-fixed-dim">verified</span>
+      <span id="toast-text">Operazione completata</span>
+    </div>
+
+    <!-- Modal: Registra Nuovo Capo -->
+    <div id="modal-add-garment" class="fixed inset-0 z-50 bg-primary/45 backdrop-blur-sm hidden items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-[420px] bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-4 max-h-[88vh] overflow-y-auto">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Nuovo Capo</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface leading-tight">Registra nell'Armadio</h3>
+          </div>
+          <button type="button" data-close-modal="modal-add-garment" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+
+        <!-- Step A: Scegli dagli asset ref o carica foto -->
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-label-md text-label-md text-on-surface uppercase">1. Seleziona Asset Studio (Ref)</span>
+            <label class="font-label-sm text-label-sm text-secondary uppercase cursor-pointer hover:underline flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">upload</span>
+              Carica Foto
+              <input id="input-custom-garment-file" type="file" accept="image/*" class="hidden" />
+            </label>
+          </div>
+          <div id="ref-garment-picker" class="grid grid-cols-5 gap-2">
+            <!-- Popolato da app.js con i 5 capi ref/ -->
+          </div>
+          <div id="custom-garment-preview-row" class="hidden items-center gap-3 p-2.5 rounded-DEFAULT bg-secondary-fixed/40 border border-secondary/20">
+            <img id="custom-garment-preview-img" src="" alt="Anteprima capo" class="w-12 h-14 object-cover rounded-sm bg-surface-container" />
+            <div class="flex flex-col min-w-0 flex-1">
+              <span class="font-label-sm text-label-sm text-secondary uppercase">Foto personalizzata caricata</span>
+              <span id="custom-garment-filename" class="font-body-sm text-body-sm text-on-surface truncate">capo.png</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step B: Dettagli del Capo -->
+        <form id="form-add-garment" class="flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="garment-name" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Nome del Capo</label>
+            <input id="garment-name" required type="text" placeholder="Es. Blazer Oversize Beige" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40" />
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="flex flex-col gap-1">
+              <label for="garment-brand" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Brand</label>
+              <input id="garment-brand" required type="text" placeholder="Es. Khaite Studio" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40" />
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="garment-size" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Taglia</label>
+              <input id="garment-size" required type="text" value="40 IT" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="flex flex-col gap-1">
+              <label for="garment-category" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Categoria</label>
+              <select id="garment-category" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40">
+                <option value="Giacche">Giacche</option>
+                <option value="Capospalla">Capospalla</option>
+                <option value="Maglie & Knit">Maglie &amp; Knit</option>
+                <option value="Pantaloni">Pantaloni</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="garment-season" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Stagione</label>
+              <select id="garment-season" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40">
+                <option value="Autunno / Inverno">Autunno / Inverno</option>
+                <option value="Primavera / Estate">Primavera / Estate</option>
+                <option value="Quattro Stagioni">Quattro Stagioni</option>
+              </select>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="garment-fabric" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Tessuto e Colore</label>
+            <input id="garment-fabric" type="text" placeholder="Es. Lana vergine sabbia" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/40" />
+          </div>
+          <div class="flex items-center gap-2 pt-2">
+            <button type="button" data-close-modal="modal-add-garment" class="flex-1 h-11 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg">Annulla</button>
+            <button type="submit" class="flex-[1.5] h-11 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-md">
+              <span class="material-symbols-outlined text-[18px]">check</span>
+              Salva Capo
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Modifica Profilo Biometrico -->
+    <div id="modal-biometrics" class="fixed inset-0 z-50 bg-primary/45 backdrop-blur-sm hidden items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-[420px] bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Calibrazione Fit</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Profilo Biometrico</h3>
+          </div>
+          <button type="button" data-close-modal="modal-biometrics" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <form id="form-biometrics" class="flex flex-col gap-3">
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="flex flex-col gap-1">
+              <label for="bio-height" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Altezza (cm)</label>
+              <input id="bio-height" type="number" min="140" max="210" required class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none" />
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="bio-size" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Taglia (es. M / 40 IT)</label>
+              <input id="bio-size" type="text" required class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="flex flex-col gap-1">
+              <label for="bio-silhouette" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Silhouette</label>
+              <select id="bio-silhouette" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none">
+                <option value="Clessidra">Clessidra</option>
+                <option value="Rettangolo">Rettangolo</option>
+                <option value="Triangolo">Triangolo</option>
+                <option value="Ovale">Ovale</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label for="bio-pose" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Guida Posa</label>
+              <select id="bio-pose" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none">
+                <option value="Frontale">Frontale</option>
+                <option value="3/4 Editoriale">3/4 Editoriale</option>
+                <option value="Dinamica">Dinamica</option>
+              </select>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-2">
+            <button type="button" data-close-modal="modal-biometrics" class="flex-1 h-11 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg">Annulla</button>
+            <button type="submit" class="flex-[1.4] h-11 rounded-full bg-primary text-on-primary font-label-lg text-label-lg">Aggiorna Profilo</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Salva nel Lookbook -->
+    <div id="modal-save-look" class="fixed inset-0 z-50 bg-primary/45 backdrop-blur-sm hidden items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-[420px] bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Archivio Personale</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Salva nel Lookbook</h3>
+          </div>
+          <button type="button" data-close-modal="modal-save-look" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <form id="form-save-look" class="flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="look-title" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Titolo Outfit</label>
+            <input id="look-title" required type="text" placeholder="Es. Autunno Rigore" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none" />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="look-occasion" class="font-label-sm text-label-sm uppercase text-on-surface-variant">Occasione</label>
+            <select id="look-occasion" class="h-11 px-4 rounded-full bg-surface-container-low text-on-surface font-body-md focus:outline-none">
+              <option value="Lavoro & Smart">Lavoro &amp; Smart</option>
+              <option value="Casual Chic">Casual Chic</option>
+              <option value="Serata">Serata</option>
+              <option value="Weekend">Weekend</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-2 pt-2">
+            <button type="button" data-close-modal="modal-save-look" class="flex-1 h-11 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg">Annulla</button>
+            <button type="submit" class="flex-[1.5] h-11 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[18px]">bookmark</span>
+              Salva Outfit
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Dettaglio Vestibilità Neurale -->
+    <div id="modal-fabric-detail" class="fixed inset-0 z-50 bg-primary/45 backdrop-blur-sm hidden items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-[390px] bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Dettaglio Vestibilità Neurale</span>
+          <button type="button" data-close-modal="modal-fabric-detail" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[16px]">close</span>
+          </button>
+        </div>
+        <h3 id="fabric-modal-title" class="font-headline-sm text-headline-sm text-on-surface">Spalle Cadenti</h3>
+        <p id="fabric-modal-desc" class="font-body-md text-body-md text-on-surface-variant">Analisi computazionale del drappeggio in caduta libera.</p>
+        <div class="flex justify-end pt-2">
+          <button type="button" data-close-modal="modal-fabric-detail" class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md">Ho capito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal: Stato Atelier & Notifiche -->
+    <div id="modal-notifications" class="fixed inset-0 z-50 bg-primary/45 backdrop-blur-sm hidden items-end sm:items-center justify-center p-4">
+      <div class="w-full max-w-[420px] bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-4 max-h-[82vh] overflow-y-auto">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Stato Atelier</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Attività &amp; Demo</h3>
+          </div>
+          <button type="button" data-close-modal="modal-notifications" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <div id="activity-log-list" class="flex flex-col gap-2"></div>
+        <div class="border-t border-on-surface/10 pt-3 flex flex-col gap-2">
+          <span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Controlli Rapidi Demo</span>
+          <div class="flex gap-2">
+            <button id="btn-start-fresh" type="button" class="flex-1 py-2.5 px-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+              Inizia da Zero
+            </button>
+            <button id="btn-reset-demo" type="button" class="flex-1 py-2.5 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-colors">
+              Ripristina Demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scripts in ordine di dipendenza (compatibili anche con file://) -->
+  <script src="js/assets-data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/tryon-engine.js"></script>
+  <script src="js/views/profilo.js"></script>
+  <script src="js/views/armadio.js"></script>
+  <script src="js/views/camerino.js"></script>
+  <script src="js/views/lookbook.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
