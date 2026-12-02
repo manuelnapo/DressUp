@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#faf9f6", "inverse-surface": "#2f312f", "on-error": "#ffffff", "error-container": "#ffdad6", "error": "#ba1a1a", "on-tertiary": "#ffffff", "surface-variant": "#e3e2e0", "on-background": "#1a1c1a", "tertiary-fixed-dim": "#b8c4ff", "tertiary-fixed": "#dde1ff", "on-secondary-fixed": "#0f0069", "on-error-container": "#93000a", "primary": "#000000", "background": "#faf9f6", "on-surface": "#1a1c1a", "on-secondary": "#ffffff", "primary-container": "#1c1b1b", "on-primary-fixed": "#1c1b1b", "surface": "#faf9f6", "secondary-fixed-dim": "#c3c0ff", "on-tertiary-container": "#7180c4", "on-secondary-fixed-variant": "#3323cc", "on-tertiary-fixed": "#001354", "primary-fixed-dim": "#c8c6c5", "surface-container-lowest": "#ffffff", "surface-container-low": "#f4f3f1", "outline-variant": "#c4c7c7", "on-secondary-container": "#fffbff", "outline": "#747878", "on-primary-container": "#858383", "surface-container-high": "#e9e8e5", "surface-container": "#efeeeb", "on-surface-variant": "#444748", "tertiary-container": "#001354", "surface-dim": "#dbdad7", "surface-container-highest": "#e3e2e0", "secondary-fixed": "#e2dfff", "surface-tint": "#5f5e5e", "secondary": "#4b41e1", "on-primary": "#ffffff", "inverse-on-surface": "#f2f1ee", "inverse-primary": "#c8c6c5", "primary-fixed": "#e5e2e1", "on-tertiary-fixed-variant": "#334282", "on-primary-fixed-variant": "#474646", "secondary-container": "#645efb", "tertiary": "#000000" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-lg": "2rem", "margin": "1.25rem", "space-xl": "2.5rem", "gutter": "1rem", "gutter-sm": "0.75rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Bodoni Moda"], "headline-lg-mobile": ["Bodoni Moda"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-hero": ["Bodoni Moda"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Bodoni Moda"] }, "fontSize": { "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "500" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.12em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "display-hero": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="DressUp Try-On Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaLYxRb79fA1ewF5ey5KOcCA4q6FEpH2403pcVWATSGKqSjbIJBIDYOwo77MVsb4p4DCF4cVBL47NpjAVYtym1hKT-6uFgjua6LFkrqSaS5pUlIPYdIgxa-Ewuw9bIxVy4HKpLCn_7k3y9Uacp6_EZ9E4aCJ8OXq4YUAlH5U31KgTwUFxkzpG1bFVO_LbfJiMWcseIFhknxYgb9uCHEy43arlhsxOQB54hOKOj0pBF"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-none">DressUp</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifiche e stato atelier" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors relative" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><a aria-label="Profilo Personale" class="w-11 h-11 flex items-center justify-center" data-path="profilo" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-surface-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdGUy8bowpcKAmdXDFOF5mNX0jomXJr4ET2ax_NOMApf9xZivxJhbviMgnSkxZYM0vKhjKqH60PmT8ahiv-wBoysPpXOLUTGCY3_VmofSlLos_EYDH_uqG1iYrl4PFV9ubHNmFiJibpBcDj3XyiVDrCMjWCtuoC3PcuXbD5cJCbJGuu5-zUFg9rcQvt2FjqYOxPhKxun_7f4LwNoJ7s3fhttSjEXuQqcSOsuVJ_Kxe"></a></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface flex-grow"><div class="flex flex-col w-full relative">
+<!-- Interactive Viewport Stage Section -->
+<section class="relative w-full px-margin pt-2 pb-6">
+<!-- State Switcher Header -->
+<div class="w-full flex items-center justify-between mb-3">
+<div class="inline-flex p-1 bg-surface-container rounded-full shadow-inner">
+<button class="px-4 py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" id="toggle-base-btn" onclick="setFittingMode('base')" type="button">
+          Prima (Base)
+        </button>
+<button class="px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-1" id="toggle-ai-btn" onclick="setFittingMode('ai')" type="button"><span class="material-symbols-outlined text-[14px]">checkroom</span>
+          Prova Virtuale</button>
+</div>
+<!-- Atelier Lens Mode -->
+<button aria-label="Cambia luce atelier" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface transition-transform active:scale-90" id="ambient-lighting-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">light_mode</span>
+</button>
+</div>
+<!-- Virtual Mirror Canvas Frame -->
+<div class="relative w-full aspect-[9/14] rounded-lg overflow-hidden bg-surface-container shadow-xl flex items-center justify-center select-none group">
+<!-- Image Layer 1: Base Original Photo -->
+<div class="absolute inset-0 w-full h-full transition-opacity duration-500 opacity-0 pointer-events-none" id="base-layer">
+<img class="w-full h-full object-cover" data-alt="Full body high-end editorial studio portrait of a poised young European woman standing upright in a minimalist concrete atelier, wearing an ivory silk neutral slip dress, warm daylight casting soft linear shadows, clean minimal aesthetics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoddyYI9qDv32NOxQ4XZGjxV5cBFU5waPxXhpHEFa99WnPzgu_bGe4jQxc-wxfEgn5ssgbSbaY_P467DA266n25ZZy1x3A30y14hisoFY3hNO4PX-q2TZpClZT7hp5UerVVQ4iI2PJhogDLDQZm1cux47uVYsYgVHIlaqk4st4f7lsgY15Jnn8Bn8qJpTd2m9B20W0JIVvjqEAAX4ACnec_PjWxpMaZ2iLMEifeHRw">
+</div>
+<!-- Image Layer 2: AI Augmented Rendered Try-On -->
+<div class="absolute inset-0 w-full h-full transition-opacity duration-500 opacity-100" id="ai-layer">
+<img class="w-full h-full object-cover" data-alt="Full body ultra-luxury fashion lookbook photograph of a stylish European woman wearing a meticulously tailored oversized beige wool blazer draped over an ivory silk garment, high fashion minimalist architectural studio background, hyper-realistic draping and photorealistic fabric grain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_AcXBFdlcww5u0IVlEwUDzAZr-NoD8vwh7Ircwxpl04xqcemKz9HWKHD38gMeSdsIRyISdBvyqgQnPOr3zO6Ih8ttTcViExrUnrmznJnSsx97l6IvYlo7Dot86MvMwJrv8WpGB1Gw75ikd6LZe213P7jnuSdRK3nR9dEt3oIUtRgu-FKO1H3jTJSV5is3dPe73yXJE8q6Vt-qhYHKL6WwHLuamQ5NP99_KipZ-W8P">
+<!-- Synthetic Neural Aura Wash Effect -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<!-- Floating Tech Spec Badge -->
+<div class="absolute top-4 left-4 z-20 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm"><span class="w-2 h-2 rounded-full bg-on-surface-variant"></span><span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Anteprima Indossata</span></div>
+<!-- Interactive Fit Touchpoints (Garment Anchors) -->
+<div class="absolute inset-0 pointer-events-none transition-opacity duration-300" id="fit-pins">
+<!-- Shoulder Pin -->
+<div class="absolute top-[28%] left-[28%] pointer-events-auto">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/95 backdrop-blur-md shadow-md flex items-center justify-center text-primary group-hover:scale-110 transition-transform" onclick="showFabricModal('Spalle Cadenti Strutturate', 'Cuciture rinforzate con taglio sartoriale laser.')" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">flare</span>
+</button>
+</div>
+<!-- Lapel Pin -->
+<div class="absolute top-[42%] right-[32%] pointer-events-auto">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/95 backdrop-blur-md shadow-md flex items-center justify-center text-primary group-hover:scale-110 transition-transform" onclick="showFabricModal('Revers Classico &amp; Lana Vergine', 'Caduta impeccabile calibrata sul baricentro corporeo.')" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">straighten</span>
+</button>
+</div>
+</div>
+<!-- Floating Side Vertical Tool Dock -->
+<div class="absolute top-4 right-4 z-20 flex flex-col gap-2.5">
+<button aria-label="Ingrandisci dettaglio" class="w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-md flex items-center justify-center text-on-surface transition-transform active:scale-95" id="zoom-toggle-btn" onclick="toggleZoom()" type="button">
+<span class="material-symbols-outlined text-[20px]">zoom_in</span>
+</button>
+<button aria-label="Salva come Outfit" class="w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-md flex items-center justify-center text-on-surface transition-transform active:scale-95 hover:text-secondary" id="save-outfit-btn" onclick="triggerToast('Outfit aggiunto alle bozze personali')" type="button">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+<button aria-label="Condividi rendering" class="w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-md flex items-center justify-center text-on-surface transition-transform active:scale-95" onclick="triggerToast('Link privato di rendering generato')" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+</div>
+<!-- Garment Quick Metadata Bottom Strip -->
+<div class="absolute bottom-3 inset-x-3 z-20 bg-surface-container-lowest/90 backdrop-blur-xl p-3 shadow-lg flex items-center justify-between rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-DEFAULT bg-surface-container-high overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Still life high-end studio shot of a luxury sand beige oversized wool blazer jacket isolated on soft cream stone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKol66fm-xjRZQXenCh9h1sxYpUlOCIgO_3YY9Z5ep1J2r434BQ-9Kp0Lkvx-xHTRx2qRjIi1QXG3HtEUSG3S_dsIRLFVHtMQI4rH3lTCwX-4jA52pQ0r277_YeQsx25Nkt6_PcGfbBF31L02i2uqKMnMeqFw7vwnECPm-hFG-7lL90LBCRkNgndLgeEd6j8wDXt4UQmqBAVVkbr7103wy_H9np05jOaYrifAor9tI">
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm leading-tight text-on-surface">Blazer Oversize Beige</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Khaite Studio • Taglia 40</span>
+</div>
+</div>
+<div class="flex flex-col items-end"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Disponibilità</span><span class="font-headline-sm text-headline-sm text-on-surface leading-tight text-[15px]">In Armadio</span></div>
+</div>
+</div>
+</section>
+<!-- Interactive Wardrobe Floating Drawer (Scegli dal tuo armadio) -->
+<section class="w-full px-margin pb-6">
+<div class="w-full bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+<!-- Drawer Header with Filter Chips -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">checkroom</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Scegli dall'Armadio</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">32 Capi</span>
+</div>
+<!-- Wardrobe Category Badges -->
+<div class="flex items-center gap-1.5 overflow-x-auto py-1 scrollbar-none">
+<button class="px-3.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md whitespace-nowrap transition-colors hover:text-on-surface" onclick="filterCategory(this)" type="button">
+          Tutti
+        </button>
+<button class="px-3.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md whitespace-nowrap transition-colors hover:text-on-surface" onclick="filterCategory(this)" type="button">
+          Tops
+        </button>
+<button class="px-3.5 py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm" onclick="filterCategory(this)" type="button">
+          Giacche
+        </button>
+<button class="px-3.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md whitespace-nowrap transition-colors hover:text-on-surface" onclick="filterCategory(this)" type="button">
+          Bottoms
+        </button>
+<button class="px-3.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md whitespace-nowrap transition-colors hover:text-on-surface" onclick="filterCategory(this)" type="button">
+          Calzature
+        </button>
+</div>
+<!-- Garment Rail Selector Carousel -->
+<div class="flex gap-3 overflow-x-auto pt-1 pb-2 scrollbar-none">
+<!-- Item 1: Active Selected Blazer Oversize Beige -->
+<div class="w-28 flex-shrink-0 flex flex-col gap-1.5 cursor-pointer relative" onclick="selectGarment(this, 'Blazer Oversize Beige', 'Khaite Studio')">
+<div class="w-full aspect-[3/4] rounded-DEFAULT bg-surface-container relative overflow-hidden shadow-md">
+<img class="w-full h-full object-cover" data-alt="Editorial catalog product shot of a luxury minimalist oversized beige blazer in structured wool twill, pristine neutral backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1zD0AAKwS_IyerDd0kulkSAYzeQ7NniStVEPqgvojhzjQmFp1MhrpbkAuELnjyts7Yb3i4JuRL7v5iQ29XgyfdgXWcYsqT6T_bePbGo8fU1l98FiFs1wE_ttSBUIQReCaHd1g5p7xjxMSV7S3GGRSclj2KLePah51J_9ZhoG86ZPlLkRap8vf-nFZMXbyI86dEOCZFh5IDzVckjj0rwSA6cDAza9dg2ZmcuFdaahR">
+<!-- Active Selection State Indicator -->
+<div class="absolute inset-0 bg-secondary/15 flex items-center justify-center">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">done</span>
+</div>
+</div>
+<div class="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded-full bg-primary/80 backdrop-blur-sm">
+<span class="font-label-sm text-label-sm text-on-primary text-[9px] uppercase">Indossato</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Blazer Oversize</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Sabbia Caldo</span>
+</div>
+</div>
+<!-- Item 2: Cappotto Sartoriale Cashmere -->
+<div class="w-28 flex-shrink-0 flex flex-col gap-1.5 cursor-pointer group" onclick="selectGarment(this, 'Cappotto Cashmere Antracite', 'The Row')">
+<div class="w-full aspect-[3/4] rounded-DEFAULT bg-surface-container relative overflow-hidden transition-all group-hover:shadow-md">
+<img class="w-full h-full object-cover" data-alt="Minimalist luxury fashion still life of an oversized dark charcoal cashmere coat draped elegantly, fine soft wool textile texture, studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByaqZ0V1X1pNXa2-L3D_NSLJ_DtlZkHU_9Wv9uHdcgI-o2y1x-ku3o-CpoTHVmnwABfsILtuprEb23cxvGhQEOTip9WAvadGftIhjjBgbs6JI8vHnX5jvgXixzOQ3CD23yOZhouwgk_pcnDc9hOQj8IJxqb1ZwIk2h5nIQL8FZOEh8eHs8Zsz20XB9O4NGaQwY1Nysd7e0nMW0d4utAxAdlnBgNlUYpBURgKkfB_M1">
+<div class="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="font-label-sm text-label-sm text-on-surface text-[9px]">Lana 100%</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">Cappotto Maxi</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Nero Fumo</span>
+</div>
+</div>
+<!-- Item 3: Trench Coat Monopetto -->
+<div class="w-28 flex-shrink-0 flex flex-col gap-1.5 cursor-pointer group" onclick="selectGarment(this, 'Trench Fluido Gabardine', 'Lemaire')">
+<div class="w-full aspect-[3/4] rounded-DEFAULT bg-surface-container relative overflow-hidden transition-all group-hover:shadow-md">
+<img class="w-full h-full object-cover" data-alt="Minimalist clean studio photography of an olive khaki fluid gabardine trench coat suspended against an off-white limestone gallery wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUGH_BOZj6rS-0k-5tpN7vjonI66U-p75pEHUEfI59DKOOa-PkUSnjPgkt3cj35FxrtyGRet2Lkw0PaVmwS7GujcY604nym34Vc9BN62uAroVC-hWKKnc63F_lasJxmvN03jERM9_zYi_ZbSLl7Tk-iEWauhnj3KEAVd_5VjF1IWR-13uAS-TO0gdjQm3yHpt_fNixMyDcFzsybZh-9u1IO2zJYbO3T2Jy1utd4Pv2">
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">Trench Monopetto</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Oliva Pallido</span>
+</div>
+</div>
+<!-- Item 4: Giacca Boxy Cropped -->
+<div class="w-28 flex-shrink-0 flex flex-col gap-1.5 cursor-pointer group" onclick="selectGarment(this, 'Giacca Boxy Lana Cotta', 'Jil Sander')">
+<div class="w-full aspect-[3/4] rounded-DEFAULT bg-surface-container relative overflow-hidden transition-all group-hover:shadow-md">
+<img class="w-full h-full object-cover" data-alt="Clean aesthetic studio product image of a cropped boxy ivory structured wool jacket with horn buttons, editorial catalog styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrWwR68YsYY9MFeHS5DP5d7-0xScDfKlSqs4fQrG_vbwqMTsKIzNBnGw6MZ0OUYkX5-2iWbfnQc8_y0_YeaBwdENY26_ER59MgLHwT2ABAx-s9C3su3e04ZwWjUl5kTD3XpmoQzEKnW359-e2E2X9sY0Y0Quoj0x0Nu9xvy3GBh2MYg0Ks0I_hSkNCWUQx-eFyUL6PA9kxnbF4D45v_Vj0K0IiGAXYMnR_tvrTi4_h">
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">Giacca Cropped</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Panna Puro</span>
+</div>
+</div>
+<!-- Item 5: Add New Garment Trigger -->
+<button class="w-28 flex-shrink-0 flex flex-col items-center justify-center aspect-[3/4] rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors gap-2 text-on-surface-variant" onclick="triggerToast('Apri fotocamera per digitalizzare nuovo capo')" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</div>
+<span class="font-label-sm text-label-sm text-center uppercase tracking-wider">Aggiungi Capo</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Sticky Prominent Bottom Actions -->
+<section class="sticky bottom-0 z-30 w-full px-margin pb-4 pt-2 bg-gradient-to-t from-surface via-surface/90 to-transparent">
+<div class="w-full flex items-center gap-2.5">
+<!-- Secondary Action: Combina Altro Capo -->
+<button class="flex-1 h-12 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-all shadow-sm" onclick="triggerToast('Seleziona un secondo strato (es. Pantaloni o Accessorio)')" type="button">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+<span>Combina</span>
+</button>
+<!-- Primary Action: Salva nel Lookbook -->
+<button class="flex-[1.4] h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-all" onclick="saveToLookbook()" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-primary" style="font-variation-settings: &quot;FILL&quot; 1;">bookmark</span>
+<span>Salva nel Lookbook</span>
+</button>
+</div>
+</section>
+<!-- Mini Toast Notification Container -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-primary text-on-primary font-body-sm text-body-sm shadow-xl transition-all duration-300 opacity-0 pointer-events-none flex items-center gap-2" id="toast">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span id="toast-text">Capo aggiornato</span>
+</div>
+<!-- Interactive Detail Modal -->
+<div class="fixed inset-0 z-50 bg-primary/40 backdrop-blur-sm flex items-end justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300" id="fabric-modal">
+<div class="w-full max-w-sm bg-surface-container-lowest rounded-lg p-5 shadow-2xl flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-bold">Dettaglio Vestibilità Neurale</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface" onclick="closeFabricModal()" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="modal-title">Spalle Cadenti</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" id="modal-desc">Analisi computazionale del drappeggio in caduta libera.</p>
+<div class="flex justify-end pt-2">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md" onclick="closeFabricModal()" type="button">
+          Ho capito
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // State controller
+  let currentMode = 'ai';
+  let isZoomed = false;
+
+  function setFittingMode(mode) {
+    const baseLayer = document.getElementById('base-layer');
+    const aiLayer = document.getElementById('ai-layer');
+    const toggleBase = document.getElementById('toggle-base-btn');
+    const toggleAi = document.getElementById('toggle-ai-btn');
+    const pins = document.getElementById('fit-pins');
+
+    currentMode = mode;
+    if (mode === 'base') {
+      baseLayer.classList.remove('opacity-0');
+      baseLayer.classList.add('opacity-100');
+      aiLayer.classList.remove('opacity-100');
+      aiLayer.classList.add('opacity-0');
+      
+      toggleBase.className = 'px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all';
+      toggleAi.className = 'px-4 py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1';
+      if (pins) pins.classList.add('opacity-0');
+      triggerToast('Visualizzazione foto sorgente senza elaborazione');
+    } else {
+      baseLayer.classList.remove('opacity-100');
+      baseLayer.classList.add('opacity-0');
+      aiLayer.classList.remove('opacity-0');
+      aiLayer.classList.add('opacity-100');
+
+      toggleAi.className = 'px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-1';
+      toggleBase.className = 'px-4 py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface';
+      if (pins) pins.classList.remove('opacity-0');
+      triggerToast('Rendering AI attivo con draping volumetrico');
+    }
+  }
+
+  function toggleZoom() {
+    const aiLayer = document.getElementById('ai-layer');
+    const baseLayer = document.getElementById('base-layer');
+    const zoomBtn = document.getElementById('zoom-toggle-btn');
+    isZoomed = !isZoomed;
+
+    const scaleClass = isZoomed ? 'scale-125' : 'scale-100';
+    aiLayer.style.transform = isZoomed ? 'scale(1.35) translateY(5%)' : 'scale(1)';
+    aiLayer.style.transition = 'transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)';
+    baseLayer.style.transform = isZoomed ? 'scale(1.35) translateY(5%)' : 'scale(1)';
+    baseLayer.style.transition = 'transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)';
+
+    zoomBtn.querySelector('span').textContent = isZoomed ? 'zoom_out' : 'zoom_in';
+  }
+
+  function filterCategory(btn) {
+    const siblings = btn.parentElement.querySelectorAll('button');
+    siblings.forEach(s => {
+      s.className = 'px-3.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md whitespace-nowrap transition-colors hover:text-on-surface';
+    });
+    btn.className = 'px-3.5 py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm';
+  }
+
+  function selectGarment(element, name, brand) {
+    triggerToast('Rendering istantaneo in corso...');
+    setTimeout(() => {
+      triggerToast(name + ' (' + brand + ') applicato');
+    }, 400);
+  }
+
+  function saveToLookbook() {
+    triggerToast('Look salvato nella collezione "Autunno Rigore"');
+    const btn = document.getElementById('save-outfit-btn');
+    if (btn) {
+      btn.classList.add('text-secondary');
+    }
+  }
+
+  function showFabricModal(title, text) {
+    const modal = document.getElementById('fabric-modal');
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-desc').textContent = text;
+    modal.classList.remove('opacity-0', 'pointer-events-none');
+    modal.classList.add('opacity-100');
+  }
+
+  function closeFabricModal() {
+    const modal = document.getElementById('fabric-modal');
+    modal.classList.remove('opacity-100');
+    modal.classList.add('opacity-0', 'pointer-events-none');
+  }
+
+  let toastTimeout;
+  function triggerToast(message) {
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toast-text');
+    toastText.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }, 2400);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="text-on-surface font-semibold scale-105"><div class="px-margin pb-3 pt-1"><div class="pointer-events-auto h-16 w-full max-w-md mx-auto bg-surface/90 backdrop-blur-2xl rounded-full shadow-[0_12px_36px_rgba(26,28,26,0.08)] px-2 flex items-center justify-between"><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant transition-all hover:text-on-surface" data-path="armadio" href="#"><span class="material-symbols-outlined text-[22px]">checkroom</span><span class="font-label-sm text-label-sm">Armadio</span></a><a aria-current="page" class="flex-1 h-full flex flex-col items-center justify-center -mt-3.5 group text-on-surface font-semibold scale-105" data-path="camerino" href="#"><div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_8px_20px_rgba(0,0,0,0.22)] transition-transform active:scale-95 group-hover:scale-105"><span class="material-symbols-outlined text-[24px] text-on-primary">auto_fix_high</span></div><span class="font-label-sm text-label-sm text-secondary font-bold mt-1">Camerino</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant transition-all hover:text-on-surface" data-path="lookbook" href="#"><span class="material-symbols-outlined text-[22px]">style</span><span class="font-label-sm text-label-sm">Lookbook</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant transition-all hover:text-on-surface" data-path="profilo" href="#"><span class="material-symbols-outlined text-[22px]">accessibility_new</span><span class="font-label-sm text-label-sm">Profilo</span></a></div></div></nav>
+
+</body></html>
