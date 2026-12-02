@@ -1,0 +1,104 @@
+/* Smooth filter transition for lighting modes */
+#camerino-frame {
+  transition: filter 0.5s ease;
+}
+
+/* Garment rail item hover */
+.garment-rail-item:hover .rounded-DEFAULT {
+  box-shadow: 0 4px 16px rgba(26, 28, 26, 0.12);
+}
+
+/* Pulsante Prova pulsazione */
+@keyframes pulseBtn {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+.tryon-btn:hover {
+  animation: pulseBtn 1s ease-in-out 2;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Neural Try-On Scan Animation */
+@keyframes neuralSweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(350%);
+    opacity: 0;
+  }
+}
+
+.neural-scan-beam {
+  animation: neuralSweep 1.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* AI Indigo Glow */
+.ai-aura-glow {
+  box-shadow: 0 0 24px -2px rgba(79, 70, 229, 0.22);
+}
+
+/* Ambient Lighting Filters in Camerino */
+.light-studio {
+  filter: contrast(1.02) brightness(1.02);
+}
+
+.light-warm {
+  filter: sepia(0.14) saturate(1.08) brightness(1.02);
+}
+
+.light-evening {
+  filter: contrast(1.08) brightness(0.9) saturate(0.95);
+}
+
+/* Modal open helper */
+.modal-open {
+  display: flex !important;
+  animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
